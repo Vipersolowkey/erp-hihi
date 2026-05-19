@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_sales_intelligence_dashboard" model="ir.actions.act_url">
+        <field name="name">Sales Intelligence</field>
+        <field name="url">/sales_intelligence/embed</field>
+        <field name="target">self</field>
+    </record>
+
+    <menuitem
+        id="menu_sales_intelligence_root"
+        name="Sales Intelligence"
+        sequence="55"
+    />
+
+    <menuitem
+        id="menu_sales_intelligence_dashboard"
+        name="Dashboard"
+        parent="menu_sales_intelligence_root"
+        action="action_sales_intelligence_dashboard"
+        sequence="10"
+    />
+</odoo>
