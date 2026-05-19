@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     "name": "ERP Sales Intelligence — Menu",
-    "version": "17.0.1.0.0",
+    "version": "19.0.1.0.0",
     "category": "Sales",
     "summary": "Mở dashboard Sales Intelligence (web app) trong menu Odoo qua iframe",
     "description": """
